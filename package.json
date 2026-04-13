@@ -1,0 +1,24 @@
+{
+  "name": "redirect",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/energy2go/redirect.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/energy2go/redirect/issues"
+  },
+  "homepage": "https://github.com/energy2go/redirect#readme",
+  "dependencies": {
+    "qrcode": "^1.5.4"
+  }
+}
